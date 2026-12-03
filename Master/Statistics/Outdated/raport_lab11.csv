@@ -1,0 +1,9 @@
+Indicator,Valoare,Interpretare
+Panta b (8 obs),0.1539,Efectul X asupra Y la 8 obs
+Intercept a (8 obs),32.6119,Valoarea Y când X=0 (8 obs)
+Panta b (30 obs),0.2042,Efectul X asupra Y la 30 obs
+Intercept a (30 obs),28.8316,Valoarea Y când X=0 (30 obs)
+R2 (8 obs),0.8476,Procentul de variație explicat (8 obs)
+R2 (30 obs),0.7814,Procentul de variație explicat (30 obs)
+Reziduu maxim,6.7921,Cea mai mare abatere a modelului
+"r(X, Z)",0.1910,Corelația dintre variabilele independente
