@@ -1,4 +1,4 @@
-//mpiCC -o Lab3 Lab3.cpp
+//mpiCC -o Lab3.exe Lab3.cpp
 //mpirun -host compute-0-1:4 Lab3.exe tree_ex1.txt
 
 #include <mpi.h>
