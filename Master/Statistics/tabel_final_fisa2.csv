@@ -1,0 +1,10 @@
+cod_local,clasa_nace,tip_pondere,pondere,angajati_alocati,status
+L1,10.71,1:1,1.0,70,mapat
+L2,11.02,1:1,1.0,45,mapat
+L3,10.61,1:1,1.0,20,mapat
+L4,10.61,1:1,1.0,30,mapat
+L5,10.51,1:n,0.6,36,mapat
+L5,10.52,1:n,0.4,24,mapat
+L6,10.32,1:n,0.30000000000000004,15,mapat
+L6,10.39,1:n,0.7,35,mapat
+L7,—,nemapat,0.0,15,nemapat
