@@ -1,6 +1,0 @@
-indicator,valoare,interpretare
-"r (x, y), 8 observații",0.9207,"corelație pozitivă, puternică: mai mult îngrășământ, în general, mai multă producție"
-"b (panta), 8 observații",0.1539,"la o creștere cu 1 kg/ha a dozei, producția crește în medie cu 0.15 q/ha"
-a (interceptul),32.61,"valoare matematică la x = 0; x = 0 nu este în intervalul observat, deci nu se interpretează"
-"R², 8 observații",0.8476,84.8% din variația producției este explicată de doza de îngrășământ (în acest eșantion)
-interval de valabilitate,[50; 135] kg/ha,predicțiile sunt valabile doar în acest interval

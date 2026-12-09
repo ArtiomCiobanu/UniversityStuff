@@ -1,7 +1,0 @@
-cerinta,valoare
-"(a) model cu două variabile: a, b1, b2, R² multiplu",a = 12.24; b1 = 0.1877; b2 = 0.0506; R² = 0.9162
-"(b) model simplu pe 30 de observații: b, R², r(x, z)","b = 0.2042; R² = 0.7814; r(x, z) = 0.1913"
-"(c) predicție multiplu pentru x = 109, z = 330",49.38 q/ha
-(d) coeficientul lui x în modelul multiplu (z constant),0.1877 q/ha per kg/ha
-(e) R² simplu vs R² multiplu; coeficientul lui x (simplu vs multiplu),R² simplu = 0.7814 vs multiplu = 0.9162; b simplu = 0.2042 vs b multiplu = 0.1877
-"(f) multicoliniaritate (|r(x, z)| > 0.8)?",nu (|r| = 0.1913)
